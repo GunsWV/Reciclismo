@@ -1,0 +1,206 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+}
+
+header{
+  background-color: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 50px;
+}
+
+.logo img{
+  width: 180px;
+}
+
+nav a{
+  text-decoration: none;
+
+  color: #2E7D32;
+
+  margin: 0 15px;
+
+  font-weight: bold;
+}
+
+header button{
+  background-color: #2E7D32;
+  color: white;
+
+  border: none;
+
+  padding: 12px 20px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+.titulo{
+  text-align: center;
+
+  padding: 70px 20px;
+}
+
+.titulo h1{
+  font-size: 50px;
+
+  color: #2E7D32;
+
+  margin-bottom: 20px;
+}
+
+.titulo p{
+  font-size: 18px;
+
+  color: #555;
+}
+
+.container-voluntario{
+  width: 90%;
+
+  margin: auto;
+
+  display: flex;
+
+  gap: 30px;
+
+  padding-bottom: 60px;
+}
+
+.info{
+  background-color: white;
+
+  flex: 1;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+.info h2{
+  color: #2E7D32;
+
+  margin-bottom: 20px;
+}
+
+.info p{
+  color: #555;
+
+  margin-bottom: 20px;
+
+  line-height: 24px;
+}
+
+.info ul{
+  margin-bottom: 30px;
+
+  padding-left: 20px;
+}
+
+.info li{
+  margin-bottom: 12px;
+
+  color: #333;
+}
+
+.info img{
+  width: 100%;
+
+  border-radius: 15px;
+}
+
+.formulario{
+  background-color: white;
+
+  flex: 1;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+.formulario h2{
+  color: #2E7D32;
+
+  margin-bottom: 25px;
+}
+
+form{
+  display: flex;
+
+  flex-direction: column;
+}
+
+input,
+select,
+textarea{
+  margin-bottom: 15px;
+
+  padding: 14px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+}
+
+textarea{
+  height: 120px;
+
+  resize: none;
+}
+
+form button{
+  background-color: #F4C20D;
+
+  color: black;
+
+  border: none;
+
+  padding: 14px;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.banner{
+  background-color: #2E7D32;
+
+  text-align: center;
+
+  padding: 60px 20px;
+
+  color: white;
+}
+
+.banner h2{
+  font-size: 40px;
+
+  margin-bottom: 20px;
+}
+
+.banner p{
+  font-size: 18px;
+}
